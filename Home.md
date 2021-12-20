@@ -1,3 +1,9 @@
-Welcome to the ECP5-PCIe wiki!
+# Welcome to the ECP5-PCIe Wiki!
 
-[Setup](Setup)
+## [Install](Install)
+
+## [Setup](Setup)
+
+## [Physical Tests](Physical%20Tests)
+
+## [Documentation](Documentation)
