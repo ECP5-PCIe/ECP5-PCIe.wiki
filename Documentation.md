@@ -2,4 +2,4 @@
 
 ![flowchart](Flowchart.svg)
 
-![flowchart](https://codeberg.org/ECP5-PCIe/ECP5-PCIe/wiki/raw/Flowchart.pdf)
+[As PDF file](https://codeberg.org/ECP5-PCIe/ECP5-PCIe/wiki/raw/Flowchart.pdf)
